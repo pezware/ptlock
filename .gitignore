@@ -1,0 +1,39 @@
+# Binaries
+ptlock
+*.exe
+*.dll
+*.dylib
+*.so
+
+# Go build/test artifacts
+*.test
+*.out
+*.prof
+coverage.html
+
+# Vendor (if not committed)
+# vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+._*
+
+# ptlock development artifacts
+/tmp/ptlock-*/
+*.keychain-db
+*.keychain
+
+# Config with real credentials (test fixtures are fine)
+config.toml
+!config.example.toml
+
+# Environment files
+.env
+.env.*

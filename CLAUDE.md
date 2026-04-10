@@ -33,4 +33,14 @@ Guidance for any coding agent (Codex, Claude, or collaborators) touching this re
 
 By looping through **review → tiny change → tests → sub-agent review → status update**, we keep the rewrite safe, traceable, and easy to hand off.
 
-Link key document below
+## Key Documents
+
+- [Design Proposal](docs/ptlock-design-proposal.md) — architecture, interfaces, threat model, gap analysis
+- [Go Guidelines](docs/go-guidelines.md) — modern Go best practices by version (adapted from JetBrains GoLand). Use features up to the version declared in `go.mod`.
+
+## Go Style
+
+- Follow [docs/go-guidelines.md](docs/go-guidelines.md) for all Go code in this repo
+- Prefer modern stdlib packages (`slices`, `maps`, `cmp`) over manual loops
+- Use `errors.Is`/`errors.As` (or `errors.AsType` on Go 1.26+), never bare `==` on errors
+- Use `t.Context()` in tests (Go 1.24+), not `context.Background()`
